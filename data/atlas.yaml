@@ -1,0 +1,22 @@
+# Settings of the MineNet atlas. Read by tools/build_atlas.py.
+id: minenet
+short: "MineNet"
+name: "ACM Workshop on Mining Network Data"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MineNet_atlas
+site: https://atlas-science.github.io/MineNet_atlas/
+intro: >-
+  Every circle is a person who took part in MineNet, the ACM Workshop on Mining Network Data:
+  a workshop on finding something useful in the records of a network, for example an attack among millions of ordinary messages.
+  It met with SIGCOMM in 2005 and 2006 and with SIGMETRICS in 2007.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/minenet/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2006.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

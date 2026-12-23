@@ -1,0 +1,5 @@
+# One row per edition of MineNet. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2005	1	sigcomm	August 26, 2005	Philadelphia, PA, USA	https://doi.org/10.1145/1080173
+2	2006	2	sigcomm	September 15, 2006	Pisa, Italy	https://doi.org/10.1145/1162678
+3	2007	3	sigmetrics	June 12, 2007	San Diego, CA, USA	https://doi.org/10.1145/1269880

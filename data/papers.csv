@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,session,Organizers,,,,minenet2005.txt
+1,2005,talk,Organizing committee,Subhabrata Sen (organizer); Chuanyi Ji (organizer); Debanjan Saha (organizer); Joe McCloskey (organizer),Organizers,,minenet2005.txt
+1,2005,session,Papers,,,,minenet2005.txt
+1,2005,paper,Detecting mass-mailing worm infected hosts by mining DNS traffic data,Keisuke Ishibashi; Tsuyoshi Toyono; Katsuyasu Toyama; Masahiro Ishino; Haruhiko Ohshima; Ichiro Mizukoshi,Papers,,minenet2005.txt
+1,2005,paper,Detecting malicious network traffic using inverse distributions of packet contents,Vijay Karamcheti; Davi Geiger; Zvi M. Kedem; S. Muthukrishnan,Papers,,minenet2005.txt
+1,2005,paper,Greynets: a definition and evaluation of sparsely populated darknets,Warren Harrop; Grenville J. Armitage,Papers,,minenet2005.txt
+1,2005,paper,Shrink: a tool for failure diagnosis in IP networks,Srikanth Kandula; Dina Katabi; Jean-Philippe Vasseur,Papers,,minenet2005.txt
+1,2005,paper,Topographical proximity for mining network alarm data,Ann Devitt; Joseph Duffin; Robert Moloney,Papers,,minenet2005.txt
+1,2005,paper,Experiences with a continuous network tracing infrastructure,Alefiya Hussain; Genevieve Bartlett; Yuri Pryadkin; John S. Heidemann; Christos Papadopoulos; Joseph A. Bannister,Papers,,minenet2005.txt
+1,2005,paper,Manifold learning visualization of network traffic data,Neal Patwari; Alfred O. Hero III; Adam Pacholski,Papers,,minenet2005.txt
+1,2005,paper,ACAS: automated construction of application signatures,Patrick Haffner; Subhabrata Sen; Oliver Spatscheck; Dongmei Wang,Papers,,minenet2005.txt
+1,2005,paper,Anemone: using end-systems as a rich network management platform,Richard Mortier; Rebecca Isaacs; Paul Barham,Papers,,minenet2005.txt
+1,2005,paper,Fast and accurate traffic matrix measurement using adaptive cardinality counting,Min Cai; Jianping Pan; Yu-Kwong Kwok; Kai Hwang,Papers,,minenet2005.txt
+1,2005,paper,A first step toward understanding inter-domain routing dynamics,Kuai Xu; Jaideep Chandrashekar; Zhi-Li Zhang,Papers,,minenet2005.txt
+1,2005,paper,Identifying BGP routing table transfers,Beichuan Zhang; Vamsi Kambhampati; Mohit Lad; Daniel Massey; Lixia Zhang,Papers,,minenet2005.txt
+1,2005,paper,Learning-based anomaly detection in BGP updates,Jian Zhang; Jennifer Rexford; Joan Feigenbaum,Papers,,minenet2005.txt
+1,2005,paper,Bayesian detection of router configuration anomalies,Khalid El-Arini; Kevin S. Killourhy,Papers,,minenet2005.txt
+1,2005,paper,Role of machine learning in configuration management of ad hoc wireless networks,Sung-eok Jeon; Chuanyi Ji,Papers,,minenet2005.txt
+2,2006,session,Papers,,,,minenet2006.txt
+2,2006,paper,Traffic classification using clustering algorithms,Jeffrey Erman; Martin F. Arlitt; Anirban Mahanti,Papers,,minenet2006.txt
+2,2006,paper,Mining web logs to debug distant connectivity problems,Emre Kiciman; David A. Maltz; Moisés Goldszmidt; John C. Platt,Papers,,minenet2006.txt
+2,2006,paper,Minerals: using data mining to detect router misconfigurations,Franck Le; Sihyung Lee; Tina Wong; Hyong S. Kim; Darrell Newcomb,Papers,,minenet2006.txt
+2,2006,paper,SVM learning of IP address structure for latency prediction,Robert Beverly; Karen R. Sollins; Arthur W. Berger,Papers,,minenet2006.txt
+2,2006,paper,Diagnosis of TCP overlay connection failures using bayesian networks,George J. Lee; Lindsey Poole,Papers,,minenet2006.txt
+2,2006,paper,Toward sophisticated detection with distributed triggers,Ling Huang; Minos N. Garofalakis; Joseph M. Hellerstein; Anthony D. Joseph; Nina Taft,Papers,,minenet2006.txt
+2,2006,paper,How to extract BGP peering information from the internet routing registry,Giuseppe Di Battista; Tiziana Refice; Massimo Rimondini,Papers,,minenet2006.txt
+2,2006,paper,SC2D: an alternative to trace anonymization,Jeffrey C. Mogul; Martin F. Arlitt,Papers,,minenet2006.txt
+2,2006,paper,Privacy-preserving performance measurements,Matthew Roughan; Yin Zhang,Papers,,minenet2006.txt
+2,2006,paper,Forensic analysis of autonomous system reachability,D. K. Lee; Sue B. Moon; Taesang Choi; Taesoo Jeong,Papers,,minenet2006.txt
+3,2007,session,Organizers,,,,minenet2007.txt
+3,2007,talk,Organizing committee,Subhabrata Sen (organizer); Sambit Sahu (organizer),Organizers,,minenet2007.txt
+3,2007,session,Papers,,,,minenet2007.txt
+3,2007,paper,A three-tier IDS via data mining approach,Tsong Song Hwang; Tsung-Ju Lee; Yuh-Jye Lee,Papers,,minenet2007.txt
+3,2007,paper,Identifying and tracking suspicious activities through IP gray space analysis,Yu Jin; Zhi-Li Zhang; Kuai Xu; Feng Cao; Sambit Sahu,Papers,,minenet2007.txt
+3,2007,paper,Comparison of anomaly signal quality in common detection metrics,Daniela Brauckhoff; Martin May; Bernhard Plattner,Papers,,minenet2007.txt
+3,2007,paper,Authentication anomaly detection: a case study on a virtual private network,Michael J. Chapple; Nitesh V. Chawla; Aaron Striegel,Papers,,minenet2007.txt
+3,2007,paper,Building a prototype for network measurement virtual observatory,Péter Mátray; István Csabai; Péter Hága; József Stéger; László Dobos; Gábor Vattay,Papers,,minenet2007.txt
+3,2007,paper,A markovian signature-based approach to IP traffic classification,Hamza Dahmouni; Sandrine Vaton; David Rossé,Papers,,minenet2007.txt
+3,2007,paper,Byte me: a case for byte accuracy in traffic classification,Jeffrey Erman; Anirban Mahanti; Martin F. Arlitt,Papers,,minenet2007.txt
+3,2007,paper,SIP-based VoIP traffic behavior profiling and its applications,Hun-Jeong Kang; Zhi-Li Zhang; Supranamaya Ranjan; Antonio Nucci,Papers,,minenet2007.txt
+3,2007,paper,Real-time monitoring of SIP infrastructure using message classification,Arup Acharya; Xiping Wang; Charles Wright; Nilanjan Banerjee; Bikram Sengupta,Papers,,minenet2007.txt
