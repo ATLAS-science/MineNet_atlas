@@ -18,6 +18,8 @@ year	kind	title	people	source
 2005	paper	Learning-based anomaly detection in BGP updates	Jian Zhang#07/314-4;Jennifer Rexford#r/JenniferRexford;Joan Feigenbaum#f/JoanFeigenbaum	https://dblp.org/rec/conf/minenet/ZhangRF05.html
 2005	paper	Bayesian detection of router configuration anomalies	Khalid El-Arini#73/2002;Kevin S. Killourhy#66/3999	https://dblp.org/rec/conf/minenet/El-AriniK05.html
 2005	paper	Role of machine learning in configuration management of ad hoc wireless networks	Sung-eok Jeon#85/5163;Chuanyi Ji#23/165	https://dblp.org/rec/conf/minenet/JeonJ05.html
+2006	session	Organizers		https://doi.org/10.1145/1162678
+2006	talk	Organizing committee	Subhabrata Sen [organizer]#71/3761;Sambit Sahu [organizer]#76/157	https://doi.org/10.1145/1162678
 2006	session	Papers		https://doi.org/10.1145/1162678
 2006	paper	Traffic classification using clustering algorithms	Jeffrey Erman#02/1075;Martin F. Arlitt#76/6339;Anirban Mahanti#m/AnirbanMahanti	https://dblp.org/rec/conf/minenet/ErmanAM06.html
 2006	paper	Mining web logs to debug distant connectivity problems	Emre Kiciman#89/1263;David A. Maltz#65/1459;Moisés Goldszmidt#37/1288;John C. Platt#27/1418	https://dblp.org/rec/conf/minenet/KicimanMGP06.html

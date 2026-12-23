@@ -24,7 +24,7 @@ MineNet has its own organizers. It met with SIGCOMM in 2005 and 2006 and with SI
 - The papers and the names of the chairs come from dblp (https://dblp.org/db/conf/minenet/). Each file in `data/programs/` names its source.
 - The people are matched with [dblp](https://dblp.org/), which gives every author an id of their own. A name that
   fits no single person in dblp is written as printed.
-- **Not complete yet**: the organizers of 2006.
+- **Not complete yet**: the talks without a paper.
 
 ## Files
 

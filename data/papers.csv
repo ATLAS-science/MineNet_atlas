@@ -17,6 +17,8 @@ edition,year,kind,title,people,session,track,programme
 1,2005,paper,Learning-based anomaly detection in BGP updates,Jian Zhang; Jennifer Rexford; Joan Feigenbaum,Papers,,minenet2005.txt
 1,2005,paper,Bayesian detection of router configuration anomalies,Khalid El-Arini; Kevin S. Killourhy,Papers,,minenet2005.txt
 1,2005,paper,Role of machine learning in configuration management of ad hoc wireless networks,Sung-eok Jeon; Chuanyi Ji,Papers,,minenet2005.txt
+2,2006,session,Organizers,,,,minenet2006.txt
+2,2006,talk,Organizing committee,Subhabrata Sen (organizer); Sambit Sahu (organizer),Organizers,,minenet2006.txt
 2,2006,session,Papers,,,,minenet2006.txt
 2,2006,paper,Traffic classification using clustering algorithms,Jeffrey Erman; Martin F. Arlitt; Anirban Mahanti,Papers,,minenet2006.txt
 2,2006,paper,Mining web logs to debug distant connectivity problems,Emre Kiciman; David A. Maltz; Moisés Goldszmidt; John C. Platt,Papers,,minenet2006.txt
