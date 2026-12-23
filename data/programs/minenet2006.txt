@@ -1,6 +1,8 @@
 # MineNet 2006 (2nd MineNet), held with SIGCOMM 2006
 # source: https://doi.org/10.1145/1162678; https://dblp.org/rec/conf/minenet/ErmanAM06.html; https://dblp.org/rec/conf/minenet/KicimanMGP06.html; https://dblp.org/rec/conf/minenet/LeLWKN06.html; https://dblp.org/rec/conf/minenet/BeverlySB06.html; https://dblp.org/rec/conf/minenet/LeeP06.html; https://dblp.org/rec/conf/minenet/HuangGHJT06.html; https://dblp.org/rec/conf/minenet/BattistaRR06.html; https://dblp.org/rec/conf/minenet/MogulA06.html; https://dblp.org/rec/conf/minenet/RoughanZ06.html; https://dblp.org/rec/conf/minenet/LeeMCJ06.html (read 2026-12-22)
 # Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Subhabrata Sen {Subhabrata Sen Dblphbxdhgb} [organizer]; Sambit Sahu {Sambit Sahu Dblphgxbfh} [organizer]
 @session Papers | 
 Traffic classification using clustering algorithms | Jeffrey Erman {Jeffrey Erman Dblpacxbahf}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}; Anirban Mahanti {Anirban Mahanti Dblpmxanirbanmahanti}
 Mining web logs to debug distant connectivity problems | Emre Kiciman {Emre Kiciman Dblpijxbcgd}; David A. Maltz {David A. Maltz Dblpgfxbefj}; Moisés Goldszmidt {Moisés Goldszmidt Dblpdhxbcii}; John C. Platt {John C. Platt Dblpchxbebi}

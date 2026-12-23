@@ -112,11 +112,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:chuanyi-ji-dblpcdxbgf",
-   "name": "Chuanyi Ji",
+   "id": "name:sambit-sahu-dblphgxbfh",
+   "name": "Sambit Sahu",
    "aliases": [],
    "dblp": [
-    "23/165"
+    "76/157"
    ],
    "orcid": "",
    "affiliations": [],
@@ -124,11 +124,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sambit-sahu-dblphgxbfh",
-   "name": "Sambit Sahu",
+   "id": "name:chuanyi-ji-dblpcdxbgf",
+   "name": "Chuanyi Ji",
    "aliases": [],
    "dblp": [
-    "76/157"
+    "23/165"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1848,12 +1848,41 @@
    "edition": 2,
    "year": 2006,
    "kind": "session",
-   "title": "Papers",
+   "title": "Organizers",
    "session": "",
    "people": []
   },
   {
    "id": "minenet2006:001",
+   "edition": 2,
+   "year": 2006,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:subhabrata-sen-dblphbxdhgb",
+     "as_printed": "Subhabrata Sen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sambit-sahu-dblphgxbfh",
+     "as_printed": "Sambit Sahu",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "minenet2006:002",
+   "edition": 2,
+   "year": 2006,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "minenet2006:003",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -1875,7 +1904,7 @@
    ]
   },
   {
-   "id": "minenet2006:002",
+   "id": "minenet2006:004",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -1901,7 +1930,7 @@
    ]
   },
   {
-   "id": "minenet2006:003",
+   "id": "minenet2006:005",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -1931,7 +1960,7 @@
    ]
   },
   {
-   "id": "minenet2006:004",
+   "id": "minenet2006:006",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -1953,7 +1982,7 @@
    ]
   },
   {
-   "id": "minenet2006:005",
+   "id": "minenet2006:007",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -1971,7 +2000,7 @@
    ]
   },
   {
-   "id": "minenet2006:006",
+   "id": "minenet2006:008",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -2001,7 +2030,7 @@
    ]
   },
   {
-   "id": "minenet2006:007",
+   "id": "minenet2006:009",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -2023,7 +2052,7 @@
    ]
   },
   {
-   "id": "minenet2006:008",
+   "id": "minenet2006:010",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -2041,7 +2070,7 @@
    ]
   },
   {
-   "id": "minenet2006:009",
+   "id": "minenet2006:011",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
@@ -2059,7 +2088,7 @@
    ]
   },
   {
-   "id": "minenet2006:010",
+   "id": "minenet2006:012",
    "edition": 2,
    "year": 2006,
    "kind": "paper",
