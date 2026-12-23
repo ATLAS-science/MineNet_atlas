@@ -1,0 +1,15 @@
+# MineNet 2007 (3rd MineNet), held with SIGMETRICS 2007
+# source: https://doi.org/10.1145/1269880; https://dblp.org/rec/conf/minenet/HwangLL07.html; https://dblp.org/rec/conf/minenet/JinZXCS07.html; https://dblp.org/rec/conf/minenet/BrauckhoffMP07.html; https://dblp.org/rec/conf/minenet/ChappleCS07.html; https://dblp.org/rec/conf/minenet/MatrayCHSDV07.html; https://dblp.org/rec/conf/minenet/DahmouniVR07.html; https://dblp.org/rec/conf/minenet/ErmanMA07.html; https://dblp.org/rec/conf/minenet/KangZRN07.html; https://dblp.org/rec/conf/minenet/AcharyaWWBS07.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Subhabrata Sen {Subhabrata Sen Dblphbxdhgb} [organizer]; Sambit Sahu {Sambit Sahu Dblphgxbfh} [organizer]
+@session Papers | 
+A three-tier IDS via data mining approach | Tsong Song Hwang {Tsong Song Hwang Dblpdixdae}; Tsung-Ju Lee {Tsung-Ju Lee Dblphaxdbcb}; Yuh-Jye Lee {Yuh-Jye Lee Dblpbcxbia}
+Identifying and tracking suspicious activities through IP gray space analysis | Yu Jin {Yu Jin Dblpagxgbheyb}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}; Kuai Xu {Kuai Xu Dblpxxkuaixu}; Feng Cao {Feng Cao Dblpabxbigh}; Sambit Sahu {Sambit Sahu Dblphgxbfh}
+Comparison of anomaly signal quality in common detection metrics | Daniela Brauckhoff {Daniela Brauckhoff Dblpcixeiee}; Martin May {Martin May Dblphfxfjc}; Bernhard Plattner {Bernhard Plattner Dblphfxgbbf}
+Authentication anomaly detection: a case study on a virtual private network | Michael J. Chapple {Michael J. Chapple Dblpicxbgfh}; Nitesh V. Chawla {Nitesh V. Chawla Dblpcxniteshvchawla}; Aaron Striegel {Aaron Striegel Dblpecxgiha}
+Building a prototype for network measurement virtual observatory | Péter Mátray {Péter Mátray Dblpgaxfife}; István Csabai {István Csabai Dblpcxistvancsabai}; Péter Hága {Péter Hága Dblpjjxgjcc}; József Stéger {József Stéger Dblphjxddic}; László Dobos {László Dobos Dblpchxegjfyb}; Gábor Vattay {Gábor Vattay Dblpicxgidc}
+A markovian signature-based approach to IP traffic classification | Hamza Dahmouni {Hamza Dahmouni Dblpebxdbif}; Sandrine Vaton {Sandrine Vaton Dblpggxjec}; David Rossé {David Rossé Dblpdbxcddf}
+Byte me: a case for byte accuracy in traffic classification | Jeffrey Erman {Jeffrey Erman Dblpacxbahf}; Anirban Mahanti {Anirban Mahanti Dblpmxanirbanmahanti}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}
+SIP-based VoIP traffic behavior profiling and its applications | Hun-Jeong Kang {Hun-Jeong Kang Dblpjhxefii}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}; Supranamaya Ranjan {Supranamaya Ranjan Dblphbxbdbg}; Antonio Nucci {Antonio Nucci Dblpidxegaa}
+Real-time monitoring of SIP infrastructure using message classification | Arup Acharya {Arup Acharya Dblpbdxfiaj}; Xiping Wang {Xiping Wang Dblpgixeeda}; Charles Wright {Charles Wright Dblpfjxchaf}; Nilanjan Banerjee {Nilanjan Banerjee Dblpbhxejbj}; Bikram Sengupta {Bikram Sengupta Dblpgdxbed}

@@ -1,0 +1,17 @@
+# All MineNet workshops. host = the bigger conference it was held together with: sigmetrics = SIGMETRICS (ACM International Conference on Measurement and Modeling of Computer Systems), sigcomm = SIGCOMM (ACM Conference on Data Communication).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2005, dates: "August 26, 2005", place: "Philadelphia, PA, USA", web: "https://doi.org/10.1145/1080173", program: "minenet2005.txt", checked: true, host: sigcomm}   # 1st MineNet
+- {n: 2, year: 2006, dates: "September 15, 2006", place: "Pisa, Italy", web: "https://doi.org/10.1145/1162678", program: "minenet2006.txt", checked: true, host: sigcomm}   # 2nd MineNet
+- {n: 3, year: 2007, dates: "June 12, 2007", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/1269880", program: "minenet2007.txt", checked: true, host: sigmetrics}   # 3rd MineNet

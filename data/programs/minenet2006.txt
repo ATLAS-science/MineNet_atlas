@@ -1,0 +1,14 @@
+# MineNet 2006 (2nd MineNet), held with SIGCOMM 2006
+# source: https://doi.org/10.1145/1162678; https://dblp.org/rec/conf/minenet/ErmanAM06.html; https://dblp.org/rec/conf/minenet/KicimanMGP06.html; https://dblp.org/rec/conf/minenet/LeLWKN06.html; https://dblp.org/rec/conf/minenet/BeverlySB06.html; https://dblp.org/rec/conf/minenet/LeeP06.html; https://dblp.org/rec/conf/minenet/HuangGHJT06.html; https://dblp.org/rec/conf/minenet/BattistaRR06.html; https://dblp.org/rec/conf/minenet/MogulA06.html; https://dblp.org/rec/conf/minenet/RoughanZ06.html; https://dblp.org/rec/conf/minenet/LeeMCJ06.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Traffic classification using clustering algorithms | Jeffrey Erman {Jeffrey Erman Dblpacxbahf}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}; Anirban Mahanti {Anirban Mahanti Dblpmxanirbanmahanti}
+Mining web logs to debug distant connectivity problems | Emre Kiciman {Emre Kiciman Dblpijxbcgd}; David A. Maltz {David A. Maltz Dblpgfxbefj}; Moisés Goldszmidt {Moisés Goldszmidt Dblpdhxbcii}; John C. Platt {John C. Platt Dblpchxbebi}
+Minerals: using data mining to detect router misconfigurations | Franck Le {Franck Le Dblpdixcjef}; Sihyung Lee {Sihyung Lee Dblpdexcica}; Tina Wong {Tina Wong Dblpeexfgh}; Hyong S. Kim {Hyong S. Kim Dblpjgxcfca}; Darrell Newcomb {Darrell Newcomb Dblpbcxcdba}
+SVM learning of IP address structure for latency prediction | Robert Beverly {Robert Beverly Dblpbcxbibh}; Karen R. Sollins {Karen R. Sollins Dblpbfxdihi}; Arthur W. Berger {Arthur W. Berger Dblpegxedef}
+Diagnosis of TCP overlay connection failures using bayesian networks | George J. Lee {George J. Lee Dblpeexddbi}; Lindsey Poole {Lindsey Poole Dblphbxeedd}
+Toward sophisticated detection with distributed triggers | Ling Huang {Ling Huang Dblpjaxdhjjyb}; Minos N. Garofalakis {Minos N. Garofalakis Dblpgxminosngarofalakis}; Joseph M. Hellerstein {Joseph M. Hellerstein Dblphxjosephmhellerstein}; Anthony D. Joseph {Anthony D. Joseph Dblpdaxcdbh}; Nina Taft {Nina Taft Dblptxninataft}
+How to extract BGP peering information from the internet routing registry | Giuseppe Di Battista {Giuseppe Di Battista Dblpbxgiuseppedibattista}; Tiziana Refice {Tiziana Refice Dblpfbxebjf}; Massimo Rimondini {Massimo Rimondini Dblpdexbdhb}
+SC2D: an alternative to trace anonymization | Jeffrey C. Mogul {Jeffrey C. Mogul Dblpmxjeffreycmogul}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}
+Privacy-preserving performance measurements | Matthew Roughan {Matthew Roughan Dblphcxgjga}; Yin Zhang {Yin Zhang Dblpjbxdaefyb}
+Forensic analysis of autonomous system reachability | D. K. Lee {D. K. Lee Dblpiaxgejc}; Sue B. Moon {Sue B. Moon Dblpmxsuebmoon}; Taesang Choi {Taesang Choi Dblpdjxfffh}; Taesoo Jeong {Taesoo Jeong Dblphexhbj}

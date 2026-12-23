@@ -1,0 +1,43 @@
+# One row per programme item of MineNet. Read by tools/import_items.py.
+year	kind	title	people	source
+2005	session	Organizers		https://doi.org/10.1145/1080173
+2005	talk	Organizing committee	Subhabrata Sen [organizer]#71/3761;Chuanyi Ji [organizer]#23/165;Debanjan Saha [organizer]#79/5022;Joe McCloskey [organizer]#73/5413	https://doi.org/10.1145/1080173
+2005	session	Papers		https://doi.org/10.1145/1080173
+2005	paper	Detecting mass-mailing worm infected hosts by mining DNS traffic data	Keisuke Ishibashi#00/6071;Tsuyoshi Toyono#25/3070;Katsuyasu Toyama#41/6016;Masahiro Ishino#22/7029;Haruhiko Ohshima#83/3443;Ichiro Mizukoshi#37/4969	https://dblp.org/rec/conf/minenet/IshibashiTTIOM05.html
+2005	paper	Detecting malicious network traffic using inverse distributions of packet contents	Vijay Karamcheti#l/VijayKaramcheti;Davi Geiger#76/1145;Zvi M. Kedem#k/ZviMKedem;S. Muthukrishnan#m/SMuthukrishnan	https://dblp.org/rec/conf/minenet/KaramchetiGKM05.html
+2005	paper	Greynets: a definition and evaluation of sparsely populated darknets	Warren Harrop#90/4556;Grenville J. Armitage#49/184	https://dblp.org/rec/conf/minenet/HarropA05.html
+2005	paper	Shrink: a tool for failure diagnosis in IP networks	Srikanth Kandula#k/SrikanthKandula;Dina Katabi#k/DinaKatabi;Jean-Philippe Vasseur#27/6742	https://dblp.org/rec/conf/minenet/KandulaKV05.html
+2005	paper	Topographical proximity for mining network alarm data	Ann Devitt#22/3121;Joseph Duffin#24/4115;Robert Moloney#95/6714	https://dblp.org/rec/conf/minenet/DevittDM05.html
+2005	paper	Experiences with a continuous network tracing infrastructure	Alefiya Hussain#13/2327;Genevieve Bartlett#81/4975;Yuri Pryadkin#89/5278;John S. Heidemann#h/JohnSHeidemann;Christos Papadopoulos#91/1770;Joseph A. Bannister#58/2056	https://dblp.org/rec/conf/minenet/HussainBPHPB05.html
+2005	paper	Manifold learning visualization of network traffic data	Neal Patwari#45/3974;Alfred O. Hero III#h/AlfredOHeroIII;Adam Pacholski#24/1005	https://dblp.org/rec/conf/minenet/PatwariHP05.html
+2005	paper	ACAS: automated construction of application signatures	Patrick Haffner#h/PatrickHaffner;Subhabrata Sen#71/3761;Oliver Spatscheck#44/2433;Dongmei Wang#65/4883	https://dblp.org/rec/conf/minenet/HaffnerSSW05.html
+2005	paper	Anemone: using end-systems as a rich network management platform	Richard Mortier#28/5155;Rebecca Isaacs#89/4883;Paul Barham#b/PaulBarham	https://dblp.org/rec/conf/minenet/MortierIB05.html
+2005	paper	Fast and accurate traffic matrix measurement using adaptive cardinality counting	Min Cai#87/5549;Jianping Pan#p/JianpingPan;Yu-Kwong Kwok#79/1432;Kai Hwang#85/276-1	https://dblp.org/rec/conf/minenet/CaiPKH05.html
+2005	paper	A first step toward understanding inter-domain routing dynamics	Kuai Xu#x/KuaiXu;Jaideep Chandrashekar#13/806;Zhi-Li Zhang#07/5905	https://dblp.org/rec/conf/minenet/XuCZ05.html
+2005	paper	Identifying BGP routing table transfers	Beichuan Zhang#81/3293-1;Vamsi Kambhampati#21/5426;Mohit Lad#79/5001;Daniel Massey#70/1616;Lixia Zhang#z/LixiaZhang1	https://dblp.org/rec/conf/minenet/ZhangKLMZ05.html
+2005	paper	Learning-based anomaly detection in BGP updates	Jian Zhang#07/314-4;Jennifer Rexford#r/JenniferRexford;Joan Feigenbaum#f/JoanFeigenbaum	https://dblp.org/rec/conf/minenet/ZhangRF05.html
+2005	paper	Bayesian detection of router configuration anomalies	Khalid El-Arini#73/2002;Kevin S. Killourhy#66/3999	https://dblp.org/rec/conf/minenet/El-AriniK05.html
+2005	paper	Role of machine learning in configuration management of ad hoc wireless networks	Sung-eok Jeon#85/5163;Chuanyi Ji#23/165	https://dblp.org/rec/conf/minenet/JeonJ05.html
+2006	session	Papers		https://doi.org/10.1145/1162678
+2006	paper	Traffic classification using clustering algorithms	Jeffrey Erman#02/1075;Martin F. Arlitt#76/6339;Anirban Mahanti#m/AnirbanMahanti	https://dblp.org/rec/conf/minenet/ErmanAM06.html
+2006	paper	Mining web logs to debug distant connectivity problems	Emre Kiciman#89/1263;David A. Maltz#65/1459;Moisés Goldszmidt#37/1288;John C. Platt#27/1418	https://dblp.org/rec/conf/minenet/KicimanMGP06.html
+2006	paper	Minerals: using data mining to detect router misconfigurations	Franck Le#38/2945;Sihyung Lee#34/2820;Tina Wong#44/567;Hyong S. Kim#96/2520;Darrell Newcomb#12/2310	https://dblp.org/rec/conf/minenet/LeLWKN06.html
+2006	paper	SVM learning of IP address structure for latency prediction	Robert Beverly#12/1817;Karen R. Sollins#15/3878;Arthur W. Berger#46/4345	https://dblp.org/rec/conf/minenet/BeverlySB06.html
+2006	paper	Diagnosis of TCP overlay connection failures using bayesian networks	George J. Lee#44/3318;Lindsey Poole#71/4433	https://dblp.org/rec/conf/minenet/LeeP06.html
+2006	paper	Toward sophisticated detection with distributed triggers	Ling Huang#90/3799-1;Minos N. Garofalakis#g/MinosNGarofalakis;Joseph M. Hellerstein#h/JosephMHellerstein;Anthony D. Joseph#30/2317;Nina Taft#t/NinaTaft	https://dblp.org/rec/conf/minenet/HuangGHJT06.html
+2006	paper	How to extract BGP peering information from the internet routing registry	Giuseppe Di Battista#b/GiuseppeDiBattista;Tiziana Refice#51/4195;Massimo Rimondini#34/1371	https://dblp.org/rec/conf/minenet/BattistaRR06.html
+2006	paper	SC2D: an alternative to trace anonymization	Jeffrey C. Mogul#m/JeffreyCMogul;Martin F. Arlitt#76/6339	https://dblp.org/rec/conf/minenet/MogulA06.html
+2006	paper	Privacy-preserving performance measurements	Matthew Roughan#72/6960;Yin Zhang#91/3045-1	https://dblp.org/rec/conf/minenet/RoughanZ06.html
+2006	paper	Forensic analysis of autonomous system reachability	D. K. Lee#80/6492;Sue B. Moon#m/SueBMoon;Taesang Choi#39/5557;Taesoo Jeong#74/719	https://dblp.org/rec/conf/minenet/LeeMCJ06.html
+2007	session	Organizers		https://doi.org/10.1145/1269880
+2007	talk	Organizing committee	Subhabrata Sen [organizer]#71/3761;Sambit Sahu [organizer]#76/157	https://doi.org/10.1145/1269880
+2007	session	Papers		https://doi.org/10.1145/1269880
+2007	paper	A three-tier IDS via data mining approach	Tsong Song Hwang#38/304;Tsung-Ju Lee#70/3121;Yuh-Jye Lee#12/180	https://dblp.org/rec/conf/minenet/HwangLL07.html
+2007	paper	Identifying and tracking suspicious activities through IP gray space analysis	Yu Jin#06/6174-1;Zhi-Li Zhang#07/5905;Kuai Xu#x/KuaiXu;Feng Cao#01/1867;Sambit Sahu#76/157	https://dblp.org/rec/conf/minenet/JinZXCS07.html
+2007	paper	Comparison of anomaly signal quality in common detection metrics	Daniela Brauckhoff#28/4844;Martin May#75/592;Bernhard Plattner#75/6115	https://dblp.org/rec/conf/minenet/BrauckhoffMP07.html
+2007	paper	Authentication anomaly detection: a case study on a virtual private network	Michael J. Chapple#82/1657;Nitesh V. Chawla#c/NiteshVChawla;Aaron Striegel#42/6870	https://dblp.org/rec/conf/minenet/ChappleCS07.html
+2007	paper	Building a prototype for network measurement virtual observatory	Péter Mátray#60/5854;István Csabai#c/IstvanCsabai;Péter Hága#99/6922;József Stéger#79/3382;László Dobos#27/4695-1;Gábor Vattay#82/6832	https://dblp.org/rec/conf/minenet/MatrayCHSDV07.html
+2007	paper	A markovian signature-based approach to IP traffic classification	Hamza Dahmouni#41/3185;Sandrine Vaton#66/942;David Rossé#31/2335	https://dblp.org/rec/conf/minenet/DahmouniVR07.html
+2007	paper	Byte me: a case for byte accuracy in traffic classification	Jeffrey Erman#02/1075;Anirban Mahanti#m/AnirbanMahanti;Martin F. Arlitt#76/6339	https://dblp.org/rec/conf/minenet/ErmanMA07.html
+2007	paper	SIP-based VoIP traffic behavior profiling and its applications	Hun-Jeong Kang#97/4588;Zhi-Li Zhang#07/5905;Supranamaya Ranjan#71/1316;Antonio Nucci#83/4600	https://dblp.org/rec/conf/minenet/KangZRN07.html
+2007	paper	Real-time monitoring of SIP infrastructure using message classification	Arup Acharya#13/5809;Xiping Wang#68/4430;Charles Wright#59/2705;Nilanjan Banerjee#17/4919;Bikram Sengupta#63/143	https://dblp.org/rec/conf/minenet/AcharyaWWBS07.html
